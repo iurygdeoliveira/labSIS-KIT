@@ -17,6 +17,7 @@ export default defineConfig({
             "report.html",
             "composer.json",
             "boost.json",
+            "AGENTS.md",
         ],
     },
     lint: {
