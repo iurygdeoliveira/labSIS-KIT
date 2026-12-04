@@ -14,6 +14,7 @@
         "devonab/filament-easy-footer": "^2.0",
         "filament/filament": "^5.0",
         "filament/spatie-laravel-media-library-plugin": "^5.0",
+        "flowframe/laravel-trend": "^0.5.0",
         "hugomyb/filament-media-action": "^5.0",
         "intervention/image": "^4.2",
         "jaydeep/laravel-time-machine": "^1.0",

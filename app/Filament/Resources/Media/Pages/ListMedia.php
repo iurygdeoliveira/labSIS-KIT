@@ -63,7 +63,7 @@ class ListMedia extends ListRecords
         return Action::make('warnBucketMissing')
             ->modal()
             ->modalHeading('Bucket LabSIS não encontrado')
-            ->modalDescription('O bucket "labsis" não existe no MinIO ou não está acessível. É necessário criar o bucket "labsis" manualmente no MinIO para que a gestão de midias funcione corretamente.')
+            ->modalDescription('O bucket de armazenamento configurado não está acessível. Verifique as credenciais no arquivo .env (AWS_BUCKET, AWS_ENDPOINT, AWS_ACCESS_KEY_ID e AWS_SECRET_ACCESS_KEY) e confirme se o bucket existe, para que a gestão de mídias funcione corretamente.')
             ->modalIcon(Heroicon::OutlinedExclamationTriangle)
             ->modalIconColor('warning')
             ->modalSubmitAction(false)
