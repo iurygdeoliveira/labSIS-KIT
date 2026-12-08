@@ -51,9 +51,9 @@
         "lucascudo/laravel-pt-br-localization": "^3.0",
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.6",
-        "pestphp/pest": "^4.2",
-        "pestphp/pest-plugin-browser": "^4.0",
-        "phpunit/phpunit": "^12.5.8",
+        "pestphp/pest": "^5.0",
+        "pestphp/pest-plugin-browser": "^5.0",
+        "phpunit/phpunit": "^13.4.7",
         "spatie/boost-spatie-guidelines": "^1.0"
     },
     "autoload": {
@@ -119,6 +119,9 @@
         }
     },
     "config": {
+        "platform": {
+            "php": "8.6.0"
+        },
         "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,

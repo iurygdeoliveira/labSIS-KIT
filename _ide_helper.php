@@ -5,7 +5,7 @@
 
 /**
  * A helper file for Laravel, to provide autocomplete information to your IDE
- * Generated for Laravel 13.45.0.
+ * Generated for Laravel 13.46.0.
  *
  * This file should not be included in your code, only analyzed by your IDE!
  *
@@ -20,7 +20,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Begin configuring a new Laravel application instance.
          *
-         * @param string|null $basePath
          * @return \Illuminate\Foundation\Configuration\ApplicationBuilder
          * @static
          */
@@ -68,7 +67,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a callback to run after loading the environment.
          *
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -82,7 +80,6 @@ namespace Illuminate\Support\Facades {
          * Register a callback to run before a bootstrapper.
          *
          * @param string $bootstrapper
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -96,7 +93,6 @@ namespace Illuminate\Support\Facades {
          * Register a callback to run after a bootstrapper.
          *
          * @param string $bootstrapper
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -482,7 +478,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Detect the application's current environment.
          *
-         * @param \Closure $callback
          * @return string
          * @static
          */
@@ -663,7 +658,6 @@ namespace Illuminate\Support\Facades {
          *
          * @template TClass of object
          * @param string|class-string<TClass> $abstract
-         * @param array $parameters
          * @return ($abstract is class-string<TClass> ? TClass : mixed)
          * @throws \Illuminate\Contracts\Container\BindingResolutionException
          * @static
@@ -752,7 +746,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Handle the incoming HTTP request and send the response to the browser.
          *
-         * @param \Illuminate\Http\Request $request
          * @return void
          * @static
          */
@@ -765,7 +758,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Handle the incoming Artisan command.
          *
-         * @param \Symfony\Component\Console\Input\InputInterface $input
          * @return int
          * @static
          */
@@ -949,7 +941,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param int $code
          * @param string $message
-         * @param array $headers
          * @return never
          * @throws \Symfony\Component\HttpKernel\Exception\HttpException
          * @throws \Symfony\Component\HttpKernel\Exception\NotFoundHttpException
@@ -1001,7 +992,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the given service provider is loaded.
          *
-         * @param string $provider
          * @return bool
          * @static
          */
@@ -1026,7 +1016,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the application's deferred services.
          *
-         * @param array $services
          * @return void
          * @static
          */
@@ -1052,7 +1041,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Add an array of services to the application's deferred services.
          *
-         * @param array $services
          * @return void
          * @static
          */
@@ -1065,7 +1053,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Remove an array of services from the application's deferred services.
          *
-         * @param array $services
          * @return void
          * @static
          */
@@ -2066,7 +2053,6 @@ namespace Illuminate\Support\Facades {
          * Register a Closure based command with the application.
          *
          * @param string $signature
-         * @param \Closure $callback
          * @return \Illuminate\Foundation\Console\ClosureCommand
          * @static
          */
@@ -2093,7 +2079,6 @@ namespace Illuminate\Support\Facades {
          * Run an Artisan console command by name.
          *
          * @param \Symfony\Component\Console\Command\Command|string $command
-         * @param array $parameters
          * @param \Symfony\Component\Console\Output\OutputInterface|null $outputBuffer
          * @return int
          * @throws \Symfony\Component\Console\Exception\CommandNotFoundException
@@ -2109,7 +2094,6 @@ namespace Illuminate\Support\Facades {
          * Queue the given console command.
          *
          * @param string $command
-         * @param array $parameters
          * @return \Illuminate\Foundation\Bus\PendingDispatch
          * @static
          */
@@ -2196,7 +2180,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the Artisan commands provided by the application.
          *
-         * @param array $commands
          * @return \Illuminate\Foundation\Console\Kernel
          * @static
          */
@@ -2209,7 +2192,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the paths that should have their Artisan commands automatically discovered.
          *
-         * @param array $paths
          * @return \Illuminate\Foundation\Console\Kernel
          * @static
          */
@@ -2222,7 +2204,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the paths that should have their Artisan "routes" automatically discovered.
          *
-         * @param array $paths
          * @return \Illuminate\Foundation\Console\Kernel
          * @static
          */
@@ -2321,7 +2302,6 @@ namespace Illuminate\Support\Facades {
          * Register a new callback based request guard.
          *
          * @param string $driver
-         * @param callable $callback
          * @return \Illuminate\Auth\AuthManager
          * @static
          */
@@ -2346,7 +2326,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the callback to be used to resolve users.
          *
-         * @param \Closure $userResolver
          * @return \Illuminate\Auth\AuthManager
          * @static
          */
@@ -2360,7 +2339,6 @@ namespace Illuminate\Support\Facades {
          * Register a custom driver creator Closure.
          *
          * @param string $driver
-         * @param \Closure $callback
          * @param-closure-this $this  $callback
          * @return \Illuminate\Auth\AuthManager
          * @static
@@ -2375,7 +2353,6 @@ namespace Illuminate\Support\Facades {
          * Register a custom provider creator Closure.
          *
          * @param string $name
-         * @param \Closure $callback
          * @return \Illuminate\Auth\AuthManager
          * @static
          */
@@ -2475,7 +2452,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Log a user into the application without sessions or cookies.
          *
-         * @param array $credentials
          * @return bool
          * @static
          */
@@ -2501,7 +2477,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Validate a user's credentials.
          *
-         * @param array $credentials
          * @return bool
          * @static
          */
@@ -2544,7 +2519,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Attempt to authenticate a user using the given credentials.
          *
-         * @param array $credentials
          * @param bool $remember
          * @return bool
          * @static
@@ -2558,7 +2532,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Attempt to authenticate a user with credentials and additional callbacks.
          *
-         * @param array $credentials
          * @param array|callable|null $callbacks
          * @param bool $remember
          * @return bool
@@ -2587,7 +2560,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Log a user into the application.
          *
-         * @param \Illuminate\Contracts\Auth\Authenticatable $user
          * @param bool $remember
          * @return void
          * @static
@@ -2743,7 +2715,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the cookie creator instance used by the guard.
          *
-         * @param \Illuminate\Contracts\Cookie\QueueingFactory $cookie
          * @return void
          * @static
          */
@@ -2768,7 +2739,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the event dispatcher instance.
          *
-         * @param \Illuminate\Contracts\Events\Dispatcher $events
          * @return void
          * @static
          */
@@ -2805,7 +2775,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the current user.
          *
-         * @param \Illuminate\Contracts\Auth\Authenticatable $user
          * @return \Illuminate\Auth\SessionGuard
          * @static
          */
@@ -2830,7 +2799,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the current request instance.
          *
-         * @param \Symfony\Component\HttpFoundation\Request $request
          * @return \Illuminate\Auth\SessionGuard
          * @static
          */
@@ -2928,7 +2896,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the user provider used by the guard.
          *
-         * @param \Illuminate\Contracts\Auth\UserProvider $provider
          * @return void
          * @static
          */
@@ -3062,7 +3029,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Render a component instance to HTML.
          *
-         * @param \Illuminate\View\Component $component
          * @return string
          * @static
          */
@@ -3087,7 +3053,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a custom Blade compiler.
          *
-         * @param callable $compiler
          * @return void
          * @static
          */
@@ -3113,7 +3078,6 @@ namespace Illuminate\Support\Facades {
          * Register an "if" statement directive.
          *
          * @param string $name
-         * @param callable $callback
          * @return void
          * @static
          */
@@ -3155,7 +3119,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register an array of class-based components.
          *
-         * @param array $components
          * @param string $prefix
          * @return void
          * @static
@@ -3181,8 +3144,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a new anonymous component path.
          *
-         * @param string $path
-         * @param string|null $prefix
          * @return void
          * @static
          */
@@ -3195,8 +3156,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register an anonymous component namespace.
          *
-         * @param string $directory
-         * @param string|null $prefix
          * @return void
          * @static
          */
@@ -3302,7 +3261,6 @@ namespace Illuminate\Support\Facades {
          * Register a handler for custom directives, binding the handler to the compiler.
          *
          * @param string $name
-         * @param callable $handler
          * @return void
          * @throws \InvalidArgumentException
          * @static
@@ -3318,7 +3276,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $name
          * @param ($bind is true ? \Closure : callable) $handler
-         * @param bool $bind
          * @return void
          * @throws \InvalidArgumentException
          * @static
@@ -3344,7 +3301,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Indicate that the following callable should be used to prepare strings for compilation.
          *
-         * @param callable $callback
          * @return \Illuminate\View\Compilers\BladeCompiler
          * @static
          */
@@ -3357,7 +3313,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a new precompiler.
          *
-         * @param callable $precompiler
          * @return void
          * @static
          */
@@ -3384,7 +3339,6 @@ namespace Illuminate\Support\Facades {
          * Execute the given callback using a custom echo format.
          *
          * @param string $format
-         * @param callable $callback
          * @return string
          * @static
          */
@@ -3446,7 +3400,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get a new component hash for a component name.
          *
-         * @param string $component
          * @return string
          * @static
          */
@@ -3458,10 +3411,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Compile a class component opening.
          *
-         * @param string $component
-         * @param string $alias
-         * @param string $data
-         * @param string $hash
          * @return string
          * @static
          */
@@ -3577,7 +3526,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register the routes for handling broadcast channel authentication and sockets.
          *
-         * @param array|null $attributes
          * @return void
          * @static
          */
@@ -3590,7 +3538,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register the routes for handling broadcast user authentication.
          *
-         * @param array|null $attributes
          * @return void
          * @static
          */
@@ -3605,7 +3552,6 @@ namespace Illuminate\Support\Facades {
          *
          * Alias of "routes" method.
          *
-         * @param array|null $attributes
          * @return void
          * @static
          */
@@ -3716,7 +3662,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get a Pusher instance for the given configuration.
          *
-         * @param array $config
          * @return \Pusher\Pusher
          * @static
          */
@@ -3729,7 +3674,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get an Ably instance for the given configuration.
          *
-         * @param array $config
          * @return \Ably\PubSub\PubSubHttpClient|\Ably\AblyRest
          * @static
          */
@@ -3781,7 +3725,6 @@ namespace Illuminate\Support\Facades {
          * Register a custom driver creator Closure.
          *
          * @param string $driver
-         * @param \Closure $callback
          * @param-closure-this $this  $callback
          * @return \Illuminate\Broadcasting\BroadcastManager
          * @static
@@ -3832,7 +3775,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get a Mercure hub instance for the given configuration.
          *
-         * @param array $config
          * @return \Symfony\Component\Mercure\HubInterface
          * @static
          */
@@ -4263,7 +4205,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Assert if a chain of jobs was dispatched.
          *
-         * @param array $expectedChain
          * @return void
          * @static
          */
@@ -4379,7 +4320,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get all of the jobs dispatched synchronously matching a truth-test callback.
          *
-         * @param string $command
          * @param callable|array<string, mixed>|null $callback
          * @return \Illuminate\Support\Collection
          * @static
@@ -4393,7 +4333,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get all of the jobs dispatched after the response was sent matching a truth-test callback.
          *
-         * @param string $command
          * @param callable|array<string, mixed>|null $callback
          * @return \Illuminate\Support\Collection
          * @static
@@ -4472,7 +4411,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Record the fake pending batch dispatch.
          *
-         * @param \Illuminate\Bus\PendingBatch $pendingBatch
          * @return \Illuminate\Bus\Batch
          * @static
          */
@@ -4485,7 +4423,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Specify if commands should be serialized and restored when being batched.
          *
-         * @param bool $serializeAndRestore
          * @return \Illuminate\Support\Testing\Fakes\BusFake
          * @static
          */
@@ -4569,7 +4506,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Build a cache repository with the given configuration.
          *
-         * @param array $config
          * @return \Illuminate\Cache\Repository
          * @throws \InvalidArgumentException
          * @static
@@ -4583,8 +4519,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new cache repository with the given implementation.
          *
-         * @param \Illuminate\Contracts\Cache\Store $store
-         * @param array $config
          * @return \Illuminate\Cache\Repository
          * @static
          */
@@ -4661,7 +4595,6 @@ namespace Illuminate\Support\Facades {
          * Register a custom driver creator Closure.
          *
          * @param string $driver
-         * @param \Closure $callback
          * @param-closure-this $this  $callback
          * @return \Illuminate\Cache\CacheManager
          * @static
@@ -4688,14 +4621,12 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a callback to be invoked when an unserializable class is encountered.
          *
-         * @param callable|null $callback
-         * @return void
          * @static
          */
         public static function handleUnserializableClassUsing($callback)
         {
             /** @var \Illuminate\Cache\CacheManager $instance */
-            $instance->handleUnserializableClassUsing($callback);
+            return $instance->handleUnserializableClassUsing($callback);
         }
 
         /**
@@ -5402,7 +5333,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Retrieve multiple items using a pipeline of individual reads.
          *
-         * @param array $keys
          * @return array
          * @internal
          * @static
@@ -5416,7 +5346,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Store multiple items in the cache indefinitely using a pipeline of individual writes.
          *
-         * @param array $values
          * @return array<array-key, bool>
          * @internal
          * @static
@@ -5459,7 +5388,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Remove multiple items from the cache using a pipeline of individual deletes.
          *
-         * @param array $keys
          * @return list<bool>
          * @internal
          * @static
@@ -5584,7 +5512,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the lock store is separate from the cache store.
          *
-         * @return bool
          * @static
          */
         public static function hasSeparateLockStore()
@@ -5734,7 +5661,6 @@ namespace Illuminate\Support\Facades {
          * Register a custom instance creator Closure.
          *
          * @param string $name
-         * @param \Closure $callback
          * @param-closure-this $this  $callback
          * @return \Illuminate\Concurrency\ConcurrencyManager
          * @static
@@ -5808,9 +5734,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the specified string configuration value.
          *
-         * @param string $key
          * @param (\Closure():(string|null))|string|null $default
-         * @return string
          * @throws \InvalidArgumentException
          * @static
          */
@@ -5823,9 +5747,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the specified integer configuration value.
          *
-         * @param string $key
          * @param (\Closure():(int|null))|int|null $default
-         * @return int
          * @throws \InvalidArgumentException
          * @static
          */
@@ -5838,9 +5760,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the specified float configuration value.
          *
-         * @param string $key
          * @param (\Closure():(float|null))|float|null $default
-         * @return float
          * @throws \InvalidArgumentException
          * @static
          */
@@ -5853,9 +5773,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the specified boolean configuration value.
          *
-         * @param string $key
          * @param (\Closure():(bool|null))|bool|null $default
-         * @return bool
          * @throws \InvalidArgumentException
          * @static
          */
@@ -5868,7 +5786,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the specified array configuration value.
          *
-         * @param string $key
          * @param (\Closure():(array<array-key, mixed>|null))|array<array-key, mixed>|null $default
          * @return array<array-key, mixed>
          * @throws \InvalidArgumentException
@@ -5883,7 +5800,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the specified array configuration value as a collection.
          *
-         * @param string $key
          * @param (\Closure():(array<array-key, mixed>|null))|array<array-key, mixed>|null $default
          * @return Collection<array-key, mixed>
          * @static
@@ -5952,7 +5868,6 @@ namespace Illuminate\Support\Facades {
          * Determine if the given configuration option exists.
          *
          * @param string $offset
-         * @return bool
          * @static
          */
         public static function offsetExists($offset)
@@ -5965,7 +5880,6 @@ namespace Illuminate\Support\Facades {
          * Get a configuration option.
          *
          * @param string $offset
-         * @return mixed
          * @static
          */
         public static function offsetGet($offset)
@@ -5979,26 +5893,24 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $offset
          * @param mixed $value
-         * @return void
          * @static
          */
         public static function offsetSet($offset, $value)
         {
             /** @var \Illuminate\Config\Repository $instance */
-            $instance->offsetSet($offset, $value);
+            return $instance->offsetSet($offset, $value);
         }
 
         /**
          * Unset a configuration option.
          *
          * @param string $offset
-         * @return void
          * @static
          */
         public static function offsetUnset($offset)
         {
             /** @var \Illuminate\Config\Repository $instance */
-            $instance->offsetUnset($offset);
+            return $instance->offsetUnset($offset);
         }
 
         /**
@@ -6412,8 +6324,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Increment a context counter.
          *
-         * @param string $key
-         * @param int $amount
          * @return \Illuminate\Log\Context\Repository
          * @static
          */
@@ -6426,8 +6336,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Decrement a context counter.
          *
-         * @param string $key
-         * @param int $amount
          * @return \Illuminate\Log\Context\Repository
          * @static
          */
@@ -6440,10 +6348,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the given value is in the given stack.
          *
-         * @param string $key
-         * @param mixed $value
-         * @param bool $strict
-         * @return bool
          * @throws \RuntimeException
          * @static
          */
@@ -6456,10 +6360,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the given value is in the given hidden stack.
          *
-         * @param string $key
-         * @param mixed $value
-         * @param bool $strict
-         * @return bool
          * @throws \RuntimeException
          * @static
          */
@@ -7038,7 +6938,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the previous / legacy encryption keys that should be utilized if decryption fails.
          *
-         * @param array $keys
          * @return \Illuminate\Encryption\Encrypter
          * @throws \RuntimeException
          * @static
@@ -7173,7 +7072,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Execute the given callable on each date creation.
          *
-         * @param callable $callable
          * @return void
          * @static
          */
@@ -7227,7 +7125,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Build a database connection instance from the given configuration.
          *
-         * @param array $config
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -7240,7 +7137,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Calculate the dynamic connection name for an on-demand connection based on its configuration.
          *
-         * @param array $config
          * @return string
          * @static
          */
@@ -7252,9 +7148,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get a database connection instance from the given configuration.
          *
-         * @param \UnitEnum|string $name
-         * @param array $config
-         * @param bool $force
          * @return \Illuminate\Database\PostgresConnection
          * @throws \RuntimeException
          * @static
@@ -7372,7 +7265,6 @@ namespace Illuminate\Support\Facades {
          * Register an extension connection resolver.
          *
          * @param string $name
-         * @param callable $resolver
          * @return void
          * @static
          */
@@ -7410,7 +7302,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the database reconnector callback.
          *
-         * @param callable $reconnector
          * @return void
          * @static
          */
@@ -7514,7 +7405,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Prepare the query bindings for execution.
          *
-         * @param array $bindings
          * @return array
          * @static
          */
@@ -7553,8 +7443,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the given commit ID has been applied.
          *
-         * @param string $value
-         * @param int $wait
          * @return bool
          * @throws \RuntimeException
          * @static
@@ -7580,8 +7468,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the schema state for the connection.
          *
-         * @param \Illuminate\Filesystem\Filesystem|null $files
-         * @param callable|null $processFactory
          * @return \Illuminate\Database\Schema\PostgresSchemaState
          * @static
          */
@@ -7712,7 +7598,6 @@ namespace Illuminate\Support\Facades {
          * @param string $query
          * @param array $bindings
          * @param bool $useReadPdo
-         * @param array $fetchUsing
          * @return array
          * @static
          */
@@ -7729,7 +7614,6 @@ namespace Illuminate\Support\Facades {
          * @param string $query
          * @param array $bindings
          * @param bool $useReadPdo
-         * @param array $fetchUsing
          * @return array
          * @static
          */
@@ -7746,7 +7630,6 @@ namespace Illuminate\Support\Facades {
          * @param string $query
          * @param array $bindings
          * @param bool $useReadPdo
-         * @param array $fetchUsing
          * @return \Generator<int, \stdClass>
          * @static
          */
@@ -8004,7 +7887,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a hook to be run just before a database transaction is started.
          *
-         * @param \Closure $callback
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8018,7 +7900,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a hook to be run just before a database query is executed.
          *
-         * @param \Closure $callback
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8103,7 +7984,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the record modification state.
          *
-         * @param bool $value
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8169,6 +8049,21 @@ namespace Illuminate\Support\Facades {
             //Method inherited from \Illuminate\Database\Connection 
             /** @var \Illuminate\Database\PostgresConnection $instance */
             return $instance->usingWritePdo($callback);
+        }
+
+        /**
+         * Execute the given callback using the read PDO connection for reads, even if the connection is sticky.
+         *
+         * @template TReturn
+         * @param (\Closure($this): TReturn) $callback
+         * @return TReturn
+         * @static
+         */
+        public static function usingReadPdo($callback)
+        {
+            //Method inherited from \Illuminate\Database\Connection 
+            /** @var \Illuminate\Database\PostgresConnection $instance */
+            return $instance->usingReadPdo($callback);
         }
 
         /**
@@ -8280,7 +8175,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the read PDO connection configuration.
          *
-         * @param array $config
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8308,7 +8202,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the direct PDO connection configuration.
          *
-         * @param array $config
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8414,7 +8307,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the query grammar used by the connection.
          *
-         * @param \Illuminate\Database\Query\Grammars\Grammar $grammar
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8441,7 +8333,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the schema grammar used by the connection.
          *
-         * @param \Illuminate\Database\Schema\Grammars\Grammar $grammar
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8468,7 +8359,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the query post processor used by the connection.
          *
-         * @param \Illuminate\Database\Query\Processors\Processor $processor
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8495,7 +8385,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the event dispatcher instance on the connection.
          *
-         * @param \Illuminate\Contracts\Events\Dispatcher $events
          * @return \Illuminate\Database\PostgresConnection
          * @static
          */
@@ -8723,7 +8612,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the server version for the connection.
          *
-         * @return string
          * @static
          */
         public static function getServerVersion()
@@ -8737,7 +8625,6 @@ namespace Illuminate\Support\Facades {
          * Register a connection resolver.
          *
          * @param string $driver
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -9386,7 +9273,6 @@ namespace Illuminate\Support\Facades {
          * Get the returned value of a file.
          *
          * @param string $path
-         * @param array $data
          * @return mixed
          * @throws \Illuminate\Contracts\Filesystem\FileNotFoundException
          * @static
@@ -9401,7 +9287,6 @@ namespace Illuminate\Support\Facades {
          * Require the given file once.
          *
          * @param string $path
-         * @param array $data
          * @return mixed
          * @throws \Illuminate\Contracts\Filesystem\FileNotFoundException
          * @static
@@ -9854,7 +9739,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get all the directories within a given directory (recursive).
          *
-         * @return array
          * @static
          */
         public static function allDirectories($directory)
@@ -10131,7 +10015,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $name
          * @param string $class
-         * @param array|null $abilities
          * @return \Illuminate\Auth\Access\Gate
          * @static
          */
@@ -10158,7 +10041,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a callback to run before all Gate checks.
          *
-         * @param callable $callback
          * @return \Illuminate\Auth\Access\Gate
          * @static
          */
@@ -10171,7 +10053,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a callback to run after all Gate checks.
          *
-         * @param callable $callback
          * @return \Illuminate\Auth\Access\Gate
          * @static
          */
@@ -10311,7 +10192,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Specify a callback to be used to guess policy names.
          *
-         * @param callable $callback
          * @return \Illuminate\Auth\Access\Gate
          * @static
          */
@@ -10375,7 +10255,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the default denial response for gates and policies.
          *
-         * @param \Illuminate\Auth\Access\Response $response
          * @return \Illuminate\Auth\Access\Gate
          * @static
          */
@@ -10388,7 +10267,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the container instance used by the gate.
          *
-         * @param \Illuminate\Contracts\Container\Container $container
          * @return \Illuminate\Auth\Access\Gate
          * @static
          */
@@ -10486,7 +10364,6 @@ namespace Illuminate\Support\Facades {
          * Hash the given value.
          *
          * @param string $value
-         * @param array $options
          * @return string
          * @static
          */
@@ -10501,7 +10378,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $value
          * @param string $hashedValue
-         * @param array $options
          * @return bool
          * @static
          */
@@ -10515,7 +10391,6 @@ namespace Illuminate\Support\Facades {
          * Check if the given hash has been hashed using the given options.
          *
          * @param string $hashedValue
-         * @param array $options
          * @return bool
          * @static
          */
@@ -10623,7 +10498,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the container instance used by the manager.
          *
-         * @param \Illuminate\Contracts\Container\Container $container
          * @return \Illuminate\Hashing\HashManager
          * @static
          */
@@ -10708,7 +10582,7 @@ namespace Illuminate\Support\Facades {
      * @method static \Closure buildStubHandler()
      * @method static \Psr\Http\Message\RequestInterface runBeforeSendingCallbacks(\Psr\Http\Message\RequestInterface $request, array $options)
      * @method static array mergeOptions(array ...$options)
-     * @method static \Illuminate\Http\Client\PendingRequest stub(callable $callback)
+     * @method static \Illuminate\Http\Client\PendingRequest stub(callable|array|\Illuminate\Support\Collection $callback)
      * @method static bool isAllowedRequestUrl(string $url)
      * @method static \Illuminate\Http\Client\PendingRequest async(bool $async = true)
      * @method static \GuzzleHttp\Promise\PromiseInterface|null getPromise()
@@ -10846,7 +10720,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get an invokable object that returns a sequence of responses in order for use during stubbing.
          *
-         * @param array $responses
          * @return \Illuminate\Http\Client\ResponseSequence
          * @static
          */
@@ -11317,7 +11190,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the container instance used by the manager.
          *
-         * @param \Illuminate\Contracts\Container\Container $container
          * @return \Illuminate\Image\ImageManager
          * @static
          */
@@ -11379,7 +11251,6 @@ namespace Illuminate\Support\Facades {
          * Get the translation for the given key.
          *
          * @param string $key
-         * @param array $replace
          * @param string|null $locale
          * @param bool $fallback
          * @return string|array
@@ -11421,7 +11292,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $key
          * @param \Countable|int|float|array $number
-         * @param array $replace
          * @param string|null $locale
          * @return string
          * @static
@@ -11435,7 +11305,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Add translation lines to the given locale.
          *
-         * @param array $lines
          * @param string $locale
          * @param string $namespace
          * @return void
@@ -11465,7 +11334,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a callback that is responsible for handling missing translation keys.
          *
-         * @param callable|null $callback
          * @return \Illuminate\Translation\Translator
          * @static
          */
@@ -11556,7 +11424,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the message selector instance.
          *
-         * @param \Illuminate\Translation\MessageSelector $selector
          * @return void
          * @static
          */
@@ -11644,7 +11511,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the loaded translation groups.
          *
-         * @param array $loaded
          * @return void
          * @static
          */
@@ -11763,7 +11629,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Build an on-demand log channel.
          *
-         * @param array $config
          * @return \Psr\Log\LoggerInterface
          * @static
          */
@@ -11776,7 +11641,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new, on-demand aggregate logger instance.
          *
-         * @param array $channels
          * @param string|null $channel
          * @return \Psr\Log\LoggerInterface
          * @static
@@ -11816,7 +11680,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Share context across channels and stacks.
          *
-         * @param array $context
          * @return \Illuminate\Log\LogManager
          * @static
          */
@@ -11892,7 +11755,6 @@ namespace Illuminate\Support\Facades {
          * Register a custom driver creator Closure.
          *
          * @param string $driver
-         * @param \Closure $callback
          * @param-closure-this $this  $callback
          * @return \Illuminate\Log\LogManager
          * @static
@@ -11932,14 +11794,12 @@ namespace Illuminate\Support\Facades {
          * System is unusable.
          *
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function emergency($message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->emergency($message, $context);
+            return $instance->emergency($message, $context);
         }
 
         /**
@@ -11949,14 +11809,12 @@ namespace Illuminate\Support\Facades {
          * trigger the SMS alerts and wake you up.
          *
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function alert($message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->alert($message, $context);
+            return $instance->alert($message, $context);
         }
 
         /**
@@ -11965,14 +11823,12 @@ namespace Illuminate\Support\Facades {
          * Example: Application component unavailable, unexpected exception.
          *
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function critical($message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->critical($message, $context);
+            return $instance->critical($message, $context);
         }
 
         /**
@@ -11980,14 +11836,12 @@ namespace Illuminate\Support\Facades {
          * be logged and monitored.
          *
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function error($message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->error($message, $context);
+            return $instance->error($message, $context);
         }
 
         /**
@@ -11997,28 +11851,24 @@ namespace Illuminate\Support\Facades {
          * that are not necessarily wrong.
          *
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function warning($message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->warning($message, $context);
+            return $instance->warning($message, $context);
         }
 
         /**
          * Normal but significant events.
          *
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function notice($message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->notice($message, $context);
+            return $instance->notice($message, $context);
         }
 
         /**
@@ -12027,28 +11877,24 @@ namespace Illuminate\Support\Facades {
          * Example: User logs in, SQL logs.
          *
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function info($message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->info($message, $context);
+            return $instance->info($message, $context);
         }
 
         /**
          * Detailed debug information.
          *
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function debug($message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->debug($message, $context);
+            return $instance->debug($message, $context);
         }
 
         /**
@@ -12056,14 +11902,12 @@ namespace Illuminate\Support\Facades {
          *
          * @param mixed $level
          * @param string|\Stringable $message
-         * @param array $context
-         * @return void
          * @static
          */
         public static function log($level, $message, $context = [])
         {
             /** @var \Illuminate\Log\LogManager $instance */
-            $instance->log($level, $message, $context);
+            return $instance->log($level, $message, $context);
         }
 
         /**
@@ -12140,7 +11984,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new transport instance.
          *
-         * @param array $config
          * @return \Symfony\Component\Mailer\Transport\TransportInterface
          * @throws \InvalidArgumentException
          * @static
@@ -12193,7 +12036,6 @@ namespace Illuminate\Support\Facades {
          * Register a custom transport creator Closure.
          *
          * @param string $driver
-         * @param \Closure $callback
          * @return \Illuminate\Mail\MailManager
          * @static
          */
@@ -12564,7 +12406,6 @@ namespace Illuminate\Support\Facades {
          * Send a new message with only a plain part.
          *
          * @param string $view
-         * @param array $data
          * @param \Closure|string $callback
          * @return void
          * @static
@@ -12579,7 +12420,6 @@ namespace Illuminate\Support\Facades {
          * Send a new message using a view.
          *
          * @param \Illuminate\Contracts\Mail\Mailable|string|array $view
-         * @param array $data
          * @param \Closure|string|null $callback
          * @return mixed|void
          * @static
@@ -12594,7 +12434,6 @@ namespace Illuminate\Support\Facades {
          * Send a new message synchronously using a view.
          *
          * @param \Illuminate\Contracts\Mail\Mailable|string|array $mailable
-         * @param array $data
          * @param \Closure|string|null $callback
          * @return void
          * @static
@@ -12702,7 +12541,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param \Illuminate\Support\Collection|mixed $notifiables
          * @param mixed $notification
-         * @param array|null $channels
          * @return void
          * @static
          */
@@ -12943,7 +12781,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the container instance used by the manager.
          *
-         * @param \Illuminate\Contracts\Container\Container $container
          * @return \Illuminate\Notifications\ChannelManager
          * @static
          */
@@ -13155,7 +12992,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Specify if notification should be serialized and restored when being "pushed" to the queue.
          *
-         * @param bool $serializeAndRestore
          * @return \Illuminate\Support\Testing\Fakes\NotificationFake
          * @static
          */
@@ -13240,6 +13076,7 @@ namespace Illuminate\Support\Facades {
      * @method static \Illuminate\Process\PendingProcess input(\Traversable|resource|string|int|float|bool|null $input)
      * @method static \Illuminate\Process\PendingProcess quietly()
      * @method static \Illuminate\Process\PendingProcess tty(bool $tty = true)
+     * @method static \Illuminate\Process\PendingProcess inheritStdio(bool $inheritStdio = true)
      * @method static \Illuminate\Process\PendingProcess options(array $options)
      * @method static \Illuminate\Contracts\Process\ProcessResult run(array|string|null $command = null, callable|null $output = null)
      * @method static \Illuminate\Process\InvokedProcess|\Illuminate\Process\FakeInvokedProcess start(array|string|null $command = null, callable|null $output = null)
@@ -13254,9 +13091,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new fake process response for testing purposes.
          *
-         * @param array|string $output
-         * @param array|string $errorOutput
-         * @param int $exitCode
          * @return \Illuminate\Process\FakeProcessResult
          * @static
          */
@@ -13281,7 +13115,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Begin describing a fake process sequence.
          *
-         * @param array $processes
          * @return \Illuminate\Process\FakeProcessSequence
          * @static
          */
@@ -13294,7 +13127,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Indicate that the process factory should fake processes.
          *
-         * @param \Closure|array|null $callback
          * @return \Illuminate\Process\Factory
          * @static
          */
@@ -13319,7 +13151,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Record the given process if processes should be recorded.
          *
-         * @param \Illuminate\Process\PendingProcess $process
          * @param \Illuminate\Contracts\Process\ProcessResult $result
          * @return \Illuminate\Process\Factory
          * @static
@@ -13333,7 +13164,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Record the given process.
          *
-         * @param \Illuminate\Process\PendingProcess $process
          * @param \Illuminate\Contracts\Process\ProcessResult $result
          * @return \Illuminate\Process\Factory
          * @static
@@ -13347,7 +13177,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Indicate that an exception should be thrown if any process is not faked.
          *
-         * @param bool $prevent
          * @return \Illuminate\Process\Factory
          * @static
          */
@@ -13386,7 +13215,6 @@ namespace Illuminate\Support\Facades {
          * Assert that a process was recorded a given number of times matching a given truth test.
          *
          * @param \Closure|array<array-key, string>|string $callback
-         * @param int $times
          * @return \Illuminate\Process\Factory
          * @static
          */
@@ -13450,7 +13278,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Start defining a pool of processes.
          *
-         * @param callable $callback
          * @return \Illuminate\Process\Pool
          * @static
          */
@@ -13463,7 +13290,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Start defining a series of piped processes.
          *
-         * @param callable|array $callback
          * @return \Illuminate\Contracts\Process\ProcessResult
          * @static
          */
@@ -13476,8 +13302,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Run a pool of processes and wait for them to finish executing.
          *
-         * @param callable $callback
-         * @param callable|null $output
          * @return \Illuminate\Process\ProcessPoolResults
          * @static
          */
@@ -13848,7 +13672,6 @@ namespace Illuminate\Support\Facades {
          * Add a queue connection resolver.
          *
          * @param string $driver
-         * @param \Closure $resolver
          * @return void
          * @static
          */
@@ -13862,7 +13685,6 @@ namespace Illuminate\Support\Facades {
          * Add a queue connection resolver.
          *
          * @param string $driver
-         * @param \Closure $resolver
          * @return void
          * @static
          */
@@ -14412,7 +14234,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $payload
          * @param \UnitEnum|string|null $queue
-         * @param array $options
          * @return mixed
          * @static
          */
@@ -14538,7 +14359,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Specify if jobs should be serialized and restored when being "pushed" to the queue.
          *
-         * @param bool $serializeAndRestore
          * @return \Illuminate\Support\Testing\Fakes\QueueFake
          * @static
          */
@@ -14575,7 +14395,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a callback to be invoked before pushing a job.
          *
-         * @param callable $callback
          * @return \Illuminate\Support\Testing\Fakes\QueueFake
          * @static
          */
@@ -14588,7 +14407,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register a callback to be invoked after pushing a job.
          *
-         * @param callable $callback
          * @return \Illuminate\Support\Testing\Fakes\QueueFake
          * @static
          */
@@ -14819,7 +14637,6 @@ namespace Illuminate\Support\Facades {
          * Register a named rate limiter configuration.
          *
          * @param \UnitEnum|string $name
-         * @param \Closure $callback
          * @return \Illuminate\Cache\RateLimiter
          * @static
          */
@@ -14847,7 +14664,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $key
          * @param int $maxAttempts
-         * @param \Closure $callback
          * @param \DateTimeInterface|\DateInterval|int $decaySeconds
          * @return mixed
          * @static
@@ -15097,7 +14913,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new redirect response, while putting the current URL in the session.
          *
-         * @param string $path
+         * @param \Illuminate\Support\Uri|string $path
          * @param int $status
          * @param array $headers
          * @param bool|null $secure
@@ -15129,7 +14945,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new redirect response to the given path.
          *
-         * @param string $path
+         * @param \Illuminate\Support\Uri|string $path
          * @param int $status
          * @param array $headers
          * @param bool|null $secure
@@ -15145,7 +14961,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new redirect response to an external URL (no validation).
          *
-         * @param string $path
+         * @param \Illuminate\Support\Uri|string $path
          * @param int $status
          * @param array $headers
          * @return \Illuminate\Http\RedirectResponse
@@ -15160,7 +14976,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new redirect response to the given HTTPS path.
          *
-         * @param string $path
+         * @param \Illuminate\Support\Uri|string $path
          * @param int $status
          * @param array $headers
          * @return \Illuminate\Http\RedirectResponse
@@ -15430,7 +15246,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the full URL for the request with the added query string parameters.
          *
-         * @param array $query
          * @return string
          * @static
          */
@@ -15677,7 +15492,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Merge new input into the current request's input array.
          *
-         * @param array $input
          * @return \Illuminate\Http\Request
          * @static
          */
@@ -15690,7 +15504,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Merge new input into the request's input, but only when that key is missing from the request.
          *
-         * @param array $input
          * @return \Illuminate\Http\Request
          * @static
          */
@@ -15703,7 +15516,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Replace the input values for the current request.
          *
-         * @param array $input
          * @return \Illuminate\Http\Request
          * @static
          */
@@ -15718,9 +15530,6 @@ namespace Illuminate\Support\Facades {
          *
          * Instead, you may use the "input" method.
          *
-         * @param string $key
-         * @param mixed $default
-         * @return mixed
          * @deprecated use ->input() instead
          * @static
          */
@@ -15845,7 +15654,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the locale for the request instance.
          *
-         * @param string $locale
          * @return void
          * @static
          */
@@ -15858,7 +15666,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the default locale for the request instance.
          *
-         * @param string $locale
          * @return void
          * @static
          */
@@ -15936,7 +15743,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the user resolver callback.
          *
-         * @param \Closure $callback
          * @return \Illuminate\Http\Request
          * @static
          */
@@ -15961,7 +15767,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the route resolver callback.
          *
-         * @param \Closure $callback
          * @return \Illuminate\Http\Request
          * @static
          */
@@ -15974,7 +15779,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get all of the input and files for the request.
          *
-         * @return array
          * @static
          */
         public static function toArray()
@@ -15987,7 +15791,6 @@ namespace Illuminate\Support\Facades {
          * Determine if the given offset exists.
          *
          * @param string $offset
-         * @return bool
          * @static
          */
         public static function offsetExists($offset)
@@ -16000,7 +15803,6 @@ namespace Illuminate\Support\Facades {
          * Get the value at the given offset.
          *
          * @param string $offset
-         * @return mixed
          * @static
          */
         public static function offsetGet($offset)
@@ -16014,26 +15816,24 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $offset
          * @param mixed $value
-         * @return void
          * @static
          */
         public static function offsetSet($offset, $value)
         {
             /** @var \Illuminate\Http\Request $instance */
-            $instance->offsetSet($offset, $value);
+            return $instance->offsetSet($offset, $value);
         }
 
         /**
          * Remove the value at the given offset.
          *
          * @param string $offset
-         * @return void
          * @static
          */
         public static function offsetUnset($offset)
         {
             /** @var \Illuminate\Http\Request $instance */
-            $instance->offsetUnset($offset);
+            return $instance->offsetUnset($offset);
         }
 
         /**
@@ -16381,7 +16181,6 @@ namespace Illuminate\Support\Facades {
          * Retrieve input from the request as a Fluent object instance.
          *
          * @param array|string|null $key
-         * @param array $default
          * @return \Illuminate\Support\Fluent
          * @static
          */
@@ -18105,7 +17904,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param mixed $content
          * @param int $status
-         * @param array $headers
          * @return \Illuminate\Http\Response
          * @static
          */
@@ -18119,7 +17917,6 @@ namespace Illuminate\Support\Facades {
          * Create a new "no content" response.
          *
          * @param int $status
-         * @param array $headers
          * @return \Illuminate\Http\Response
          * @static
          */
@@ -18135,7 +17932,6 @@ namespace Illuminate\Support\Facades {
          * @param string|array $view
          * @param array $data
          * @param int $status
-         * @param array $headers
          * @return \Illuminate\Http\Response
          * @static
          */
@@ -18150,7 +17946,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param mixed $data
          * @param int $status
-         * @param array $headers
          * @param int $options
          * @return \Illuminate\Http\JsonResponse
          * @static
@@ -18167,7 +17962,6 @@ namespace Illuminate\Support\Facades {
          * @param string $callback
          * @param mixed $data
          * @param int $status
-         * @param array $headers
          * @param int $options
          * @return \Illuminate\Http\JsonResponse
          * @static
@@ -18183,7 +17977,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $content
          * @param int $status
-         * @param array $headers
          * @return \Illuminate\Http\Response
          * @static
          */
@@ -18196,9 +17989,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new event stream response.
          *
-         * @param \Closure $callback
-         * @param array $headers
-         * @param \Illuminate\Http\StreamedEvent|string|null $endStreamWith
          * @return \Symfony\Component\HttpFoundation\StreamedResponse
          * @static
          */
@@ -18213,7 +18003,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param callable|null $callback
          * @param int $status
-         * @param array $headers
          * @return \Symfony\Component\HttpFoundation\StreamedResponse
          * @static
          */
@@ -18244,7 +18033,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param callable $callback
          * @param string|null $name
-         * @param array $headers
          * @param string|null $disposition
          * @return \Symfony\Component\HttpFoundation\StreamedResponse
          * @throws \Illuminate\Routing\Exceptions\StreamedResponseException
@@ -18261,7 +18049,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param \SplFileInfo|string $file
          * @param string|null $name
-         * @param array $headers
          * @param string|null $disposition
          * @return \Symfony\Component\HttpFoundation\BinaryFileResponse
          * @static
@@ -18276,7 +18063,6 @@ namespace Illuminate\Support\Facades {
          * Return the raw contents of a binary file.
          *
          * @param \SplFileInfo|string $file
-         * @param array $headers
          * @return \Symfony\Component\HttpFoundation\BinaryFileResponse
          * @static
          */
@@ -18289,7 +18075,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new redirect response to the given path.
          *
-         * @param string $path
+         * @param \Illuminate\Support\Uri|string $path
          * @param int $status
          * @param array $headers
          * @param bool|null $secure
@@ -18337,7 +18123,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new redirect response, while putting the current URL in the session.
          *
-         * @param string $path
+         * @param \Illuminate\Support\Uri|string $path
          * @param int $status
          * @param array $headers
          * @param bool|null $secure
@@ -18604,7 +18390,6 @@ namespace Illuminate\Support\Facades {
          * @param string $view
          * @param array $data
          * @param int|array $status
-         * @param array $headers
          * @return \Illuminate\Routing\Route
          * @static
          */
@@ -18632,8 +18417,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register an array of resource controllers.
          *
-         * @param array $resources
-         * @param array $options
          * @return void
          * @static
          */
@@ -18646,8 +18429,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register an array of resource controllers that can be soft deleted.
          *
-         * @param array $resources
-         * @param array $options
          * @return void
          * @static
          */
@@ -18662,7 +18443,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $name
          * @param string $controller
-         * @param array $options
          * @return \Illuminate\Routing\PendingResourceRegistration
          * @static
          */
@@ -18675,8 +18455,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register an array of API resource controllers.
          *
-         * @param array $resources
-         * @param array $options
          * @return void
          * @static
          */
@@ -18691,7 +18469,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $name
          * @param string $controller
-         * @param array $options
          * @return \Illuminate\Routing\PendingResourceRegistration
          * @static
          */
@@ -18704,8 +18481,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register an array of singleton resource controllers.
          *
-         * @param array $singletons
-         * @param array $options
          * @return void
          * @static
          */
@@ -18720,7 +18495,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $name
          * @param string $controller
-         * @param array $options
          * @return \Illuminate\Routing\PendingSingletonResourceRegistration
          * @static
          */
@@ -18733,8 +18507,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register an array of API singleton resource controllers.
          *
-         * @param array $singletons
-         * @param array $options
          * @return void
          * @static
          */
@@ -18749,7 +18521,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $name
          * @param string $controller
-         * @param array $options
          * @return \Illuminate\Routing\PendingSingletonResourceRegistration
          * @static
          */
@@ -18762,7 +18533,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a route group with shared attributes.
          *
-         * @param array $attributes
          * @param \Closure|array|string $routes
          * @return \Illuminate\Routing\Router
          * @static
@@ -18845,7 +18615,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Dispatch the request to the application.
          *
-         * @param \Illuminate\Http\Request $request
          * @return \Symfony\Component\HttpFoundation\Response
          * @static
          */
@@ -18858,7 +18627,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Dispatch the request to a route and return the response.
          *
-         * @param \Illuminate\Http\Request $request
          * @return \Symfony\Component\HttpFoundation\Response
          * @static
          */
@@ -18871,7 +18639,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Gather the middleware for the given route with resolved class names.
          *
-         * @param \Illuminate\Routing\Route $route
          * @return array
          * @static
          */
@@ -18884,8 +18651,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Resolve a flat array of middleware classes from the provided array.
          *
-         * @param array $middleware
-         * @param array $excluded
          * @return array
          * @static
          */
@@ -19033,7 +18798,6 @@ namespace Illuminate\Support\Facades {
          * Register a group of middleware.
          *
          * @param string $name
-         * @param array $middleware
          * @return \Illuminate\Routing\Router
          * @static
          */
@@ -19120,7 +18884,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $key
          * @param string $class
-         * @param \Closure|null $callback
          * @return void
          * @static
          */
@@ -19361,7 +19124,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the global resource parameter mapping.
          *
-         * @param array $parameters
          * @return void
          * @static
          */
@@ -19374,7 +19136,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get or set the verbs used in the resource URIs.
          *
-         * @param array $verbs
          * @return array|null
          * @static
          */
@@ -19399,7 +19160,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the route collection instance.
          *
-         * @param \Illuminate\Routing\RouteCollection $routes
          * @return void
          * @static
          */
@@ -19412,7 +19172,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the compiled route collection instance.
          *
-         * @param array $routes
          * @return void
          * @static
          */
@@ -19425,7 +19184,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Remove any duplicate middleware from the given array.
          *
-         * @param array $middleware
          * @return array
          * @static
          */
@@ -19437,7 +19195,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the container instance used by the router.
          *
-         * @param \Illuminate\Container\Container $container
          * @return \Illuminate\Routing\Router
          * @static
          */
@@ -19612,7 +19369,6 @@ namespace Illuminate\Support\Facades {
          * Add a new callback event to the schedule.
          *
          * @param string|callable $callback
-         * @param array $parameters
          * @return \Illuminate\Console\Scheduling\CallbackEvent
          * @static
          */
@@ -19626,7 +19382,6 @@ namespace Illuminate\Support\Facades {
          * Add a new Artisan command event to the schedule.
          *
          * @param \Symfony\Component\Console\Command\Command|string $command
-         * @param array $parameters
          * @return \Illuminate\Console\Scheduling\Event
          * @static
          */
@@ -19655,7 +19410,6 @@ namespace Illuminate\Support\Facades {
          * Add a new command event to the schedule.
          *
          * @param string $command
-         * @param array $parameters
          * @return \Illuminate\Console\Scheduling\Event
          * @static
          */
@@ -19668,7 +19422,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create new schedule group.
          *
-         * @param \Closure $events
          * @return void
          * @throws \RuntimeException
          * @static
@@ -19696,8 +19449,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the server is allowed to run this event.
          *
-         * @param \Illuminate\Console\Scheduling\Event $event
-         * @param \DateTimeInterface $time
          * @return bool
          * @static
          */
@@ -19774,7 +19525,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the schedule has been interrupted since the given time.
          *
-         * @param \DateTimeInterface $time
          * @return bool
          * @static
          */
@@ -19956,7 +19706,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the default morph key type for migrations.
          *
-         * @param string $type
          * @return void
          * @throws \InvalidArgumentException
          * @static
@@ -20150,9 +19899,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Execute a table builder callback if the given table has a given column.
          *
-         * @param string $table
-         * @param string $column
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -20166,9 +19912,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Execute a table builder callback if the given table doesn't have a given column.
          *
-         * @param string $table
-         * @param string $column
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -20182,10 +19925,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Execute a table builder callback if the given table has a given index.
          *
-         * @param string $table
-         * @param string|array $index
-         * @param \Closure $callback
-         * @param string|null $type
          * @return void
          * @static
          */
@@ -20199,10 +19938,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Execute a table builder callback if the given table doesn't have a given index.
          *
-         * @param string $table
-         * @param string|array $index
-         * @param \Closure $callback
-         * @param string|null $type
          * @return void
          * @static
          */
@@ -20350,7 +20085,6 @@ namespace Illuminate\Support\Facades {
          * Modify a table on the schema.
          *
          * @param string $table
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -20365,7 +20099,6 @@ namespace Illuminate\Support\Facades {
          * Create a new table on the schema.
          *
          * @param string $table
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -20765,7 +20498,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the container instance used by the manager.
          *
-         * @param \Illuminate\Contracts\Container\Container $container
          * @return \Illuminate\Session\SessionManager
          * @static
          */
@@ -20840,7 +20572,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get a subset of the session data.
          *
-         * @param array $keys
          * @return array
          * @static
          */
@@ -20853,7 +20584,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get all the session data except for a specified array of items.
          *
-         * @param array $keys
          * @return array
          * @static
          */
@@ -20973,7 +20703,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Replace the given session attributes entirely.
          *
-         * @param array $attributes
          * @return void
          * @static
          */
@@ -21001,7 +20730,6 @@ namespace Illuminate\Support\Facades {
          * Get an item from the session, or store the default value.
          *
          * @param \UnitEnum|string $key
-         * @param \Closure $callback
          * @return mixed
          * @static
          */
@@ -21109,7 +20837,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Flash an input array to the session.
          *
-         * @param array $value
          * @return void
          * @static
          */
@@ -21433,7 +21160,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the underlying session handler implementation.
          *
-         * @param \SessionHandlerInterface $handler
          * @return \SessionHandlerInterface
          * @static
          */
@@ -21585,8 +21311,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create an instance of the local driver.
          *
-         * @param array $config
-         * @param string $name
          * @return \Illuminate\Filesystem\LocalFilesystemAdapter
          * @static
          */
@@ -21599,7 +21323,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create an instance of the ftp driver.
          *
-         * @param array $config
          * @return \Illuminate\Filesystem\LocalFilesystemAdapter
          * @static
          */
@@ -21612,7 +21335,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create an instance of the sftp driver.
          *
-         * @param array $config
          * @return \Illuminate\Filesystem\LocalFilesystemAdapter
          * @static
          */
@@ -21625,7 +21347,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create an instance of the Amazon S3 driver.
          *
-         * @param array $config
          * @return \Illuminate\Contracts\Filesystem\Cloud
          * @static
          */
@@ -21638,8 +21359,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a read-through filesystem driver.
          *
-         * @param array $config
-         * @param string $name
          * @return \Illuminate\Filesystem\LocalFilesystemAdapter
          * @static
          */
@@ -21652,7 +21371,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a scoped driver.
          *
-         * @param array $config
          * @return \Illuminate\Filesystem\LocalFilesystemAdapter
          * @throws \InvalidArgumentException
          * @static
@@ -21731,7 +21449,6 @@ namespace Illuminate\Support\Facades {
          * Register a custom driver creator Closure.
          *
          * @param string $driver
-         * @param \Closure $callback
          * @param-closure-this $this  $callback
          * @return \Illuminate\Filesystem\FilesystemManager
          * @static
@@ -21784,7 +21501,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $path
          * @param \DateTimeInterface $expiration
-         * @param array $options
          * @return string
          * @throws \RuntimeException
          * @static
@@ -21800,7 +21516,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $path
          * @param \DateTimeInterface $expiration
-         * @param array $options
          * @return array
          * @throws \RuntimeException
          * @static
@@ -21814,7 +21529,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Specify the name of the disk the adapter is managing.
          *
-         * @param string $disk
          * @return \Illuminate\Filesystem\LocalFilesystemAdapter
          * @static
          */
@@ -21827,8 +21541,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Indicate that signed URLs should serve the corresponding files.
          *
-         * @param bool $serve
-         * @param \Closure|null $urlGeneratorResolver
          * @return \Illuminate\Filesystem\LocalFilesystemAdapter
          * @static
          */
@@ -22076,7 +21788,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $path
          * @param string|null $name
-         * @param array $headers
          * @param string|null $disposition
          * @return \Symfony\Component\HttpFoundation\StreamedResponse
          * @throws UnableToRetrieveMetadata
@@ -22092,10 +21803,8 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a streamed download response for a given file.
          *
-         * @param \Illuminate\Http\Request $request
          * @param string $path
          * @param string|null $name
-         * @param array $headers
          * @return \Symfony\Component\HttpFoundation\StreamedResponse
          * @throws UnableToRetrieveMetadata
          * @static
@@ -22112,7 +21821,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $path
          * @param string|null $name
-         * @param array $headers
          * @return \Symfony\Component\HttpFoundation\StreamedResponse
          * @throws UnableToRetrieveMetadata
          * @static
@@ -22402,7 +22110,6 @@ namespace Illuminate\Support\Facades {
          *
          * @param string $path
          * @param resource $resource
-         * @param array $options
          * @return bool
          * @static
          */
@@ -22556,7 +22263,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Define a custom callback that generates file download responses.
          *
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -22570,7 +22276,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Define a custom temporary URL builder callback.
          *
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -22584,7 +22289,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Define a custom temporary upload URL builder callback.
          *
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -22857,9 +22561,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the given request has a valid signature.
          *
-         * @param \Illuminate\Http\Request $request
          * @param bool $absolute
-         * @param \Closure|array $ignoreQuery
          * @return bool
          * @static
          */
@@ -22872,8 +22574,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the given request has a valid signature for a relative URL.
          *
-         * @param \Illuminate\Http\Request $request
-         * @param \Closure|array $ignoreQuery
          * @return bool
          * @static
          */
@@ -22886,9 +22586,7 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the signature from the given request matches the URL.
          *
-         * @param \Illuminate\Http\Request $request
          * @param bool $absolute
-         * @param \Closure|array $ignoreQuery
          * @return bool
          * @static
          */
@@ -22901,7 +22599,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the expires timestamp from the given request is not from the past.
          *
-         * @param \Illuminate\Http\Request $request
          * @return bool
          * @static
          */
@@ -23017,7 +22714,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the default named parameters used by the URL generator.
          *
-         * @param array $defaults
          * @return void
          * @static
          */
@@ -23068,7 +22764,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the URL origin for all generated URLs.
          *
-         * @param string|null $root
          * @return void
          * @static
          */
@@ -23095,7 +22790,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the URL origin for all generated asset URLs.
          *
-         * @param string|null $root
          * @return void
          * @static
          */
@@ -23108,7 +22802,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set a callback to be used to format the host of generated URLs.
          *
-         * @param \Closure $callback
          * @return \Illuminate\Routing\UrlGenerator
          * @static
          */
@@ -23121,7 +22814,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set a callback to be used to format the path of generated URLs.
          *
-         * @param \Closure $callback
          * @return \Illuminate\Routing\UrlGenerator
          * @static
          */
@@ -23158,7 +22850,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the current request instance.
          *
-         * @param \Illuminate\Http\Request $request
          * @return void
          * @static
          */
@@ -23171,7 +22862,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the route collection.
          *
-         * @param \Illuminate\Routing\RouteCollectionInterface $routes
          * @return \Illuminate\Routing\UrlGenerator
          * @static
          */
@@ -23184,7 +22874,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the session resolver for the generator.
          *
-         * @param callable $sessionResolver
          * @return \Illuminate\Routing\UrlGenerator
          * @static
          */
@@ -23197,7 +22886,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the encryption key resolver.
          *
-         * @param callable $keyResolver
          * @return \Illuminate\Routing\UrlGenerator
          * @static
          */
@@ -23210,7 +22898,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Clone a new instance of the URL generator with a different encryption key resolver.
          *
-         * @param callable $keyResolver
          * @return \Illuminate\Routing\UrlGenerator
          * @static
          */
@@ -23223,7 +22910,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the callback that should be used to attempt to resolve missing named routes.
          *
-         * @param callable $missingNamedRouteResolver
          * @return \Illuminate\Routing\UrlGenerator
          * @static
          */
@@ -23317,10 +23003,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new Validator instance.
          *
-         * @param array $data
-         * @param array $rules
-         * @param array $messages
-         * @param array $attributes
          * @return \Illuminate\Validation\Validator
          * @static
          */
@@ -23333,10 +23015,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Validate the given data against the provided rules.
          *
-         * @param array $data
-         * @param array $rules
-         * @param array $messages
-         * @param array $attributes
          * @return array
          * @throws \Illuminate\Validation\ValidationException
          * @static
@@ -23446,7 +23124,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the Validator instance resolver.
          *
-         * @param \Closure $resolver
          * @return void
          * @static
          */
@@ -23483,7 +23160,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the Presence Verifier implementation.
          *
-         * @param \Illuminate\Validation\PresenceVerifierInterface $presenceVerifier
          * @return void
          * @static
          */
@@ -23508,7 +23184,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the container instance used by the validation factory.
          *
-         * @param \Illuminate\Contracts\Container\Container $container
          * @return \Illuminate\Validation\Factory
          * @static
          */
@@ -23556,7 +23231,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the first view that actually exists from the given list.
          *
-         * @param array $views
          * @param \Illuminate\Contracts\Support\Arrayable|array $data
          * @param array $mergeData
          * @return \Illuminate\Contracts\View\View
@@ -23697,7 +23371,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Determine if the given once token has been rendered.
          *
-         * @param string $id
          * @return bool
          * @static
          */
@@ -23710,7 +23383,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Mark the given once token as having been rendered.
          *
-         * @param string $id
          * @return void
          * @static
          */
@@ -23866,7 +23538,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the view finder instance.
          *
-         * @param \Illuminate\View\ViewFinderInterface $finder
          * @return void
          * @static
          */
@@ -23903,7 +23574,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the event dispatcher instance.
          *
-         * @param \Illuminate\Contracts\Events\Dispatcher $events
          * @return void
          * @static
          */
@@ -23928,7 +23598,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the IoC container instance.
          *
-         * @param \Illuminate\Contracts\Container\Container $container
          * @return void
          * @static
          */
@@ -24019,7 +23688,6 @@ namespace Illuminate\Support\Facades {
          * Start a component rendering process.
          *
          * @param \Illuminate\Contracts\View\View|\Illuminate\Contracts\Support\Htmlable|\Closure|string $view
-         * @param array $data
          * @return void
          * @static
          */
@@ -24032,8 +23700,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Get the first view that actually exists from the given list, and start a component.
          *
-         * @param array $names
-         * @param array $data
          * @return void
          * @static
          */
@@ -24113,7 +23779,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Register multiple view composers via an array.
          *
-         * @param array $composers
          * @return array
          * @static
          */
@@ -31626,7 +31291,6 @@ namespace  {
     class Eloquent extends \Illuminate\Database\Eloquent\Model {        /**
          * Create and return an un-saved model instance.
          *
-         * @param array $attributes
          * @return TModel
          * @static
          */
@@ -31666,7 +31330,6 @@ namespace  {
         /**
          * Remove all or passed registered global scopes.
          *
-         * @param array|null $scopes
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -31679,7 +31342,6 @@ namespace  {
         /**
          * Remove all global scopes except the given scopes.
          *
-         * @param array $scopes
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -31857,7 +31519,6 @@ namespace  {
         /**
          * Create a collection of models from plain arrays.
          *
-         * @param array $items
          * @return \Illuminate\Database\Eloquent\Collection<int, TModel>
          * @static
          */
@@ -32028,7 +31689,6 @@ namespace  {
         /**
          * Get the first record matching the attributes or instantiate it.
          *
-         * @param array $attributes
          * @param (\Closure(): array)|array $values
          * @return TModel
          * @static
@@ -32042,7 +31702,6 @@ namespace  {
         /**
          * Get the first record matching the attributes. If the record is not found, create it.
          *
-         * @param array $attributes
          * @param (\Closure(): array)|array $values
          * @return TModel
          * @static
@@ -32056,7 +31715,6 @@ namespace  {
         /**
          * Attempt to create the record. If a unique constraint violation occurs, attempt to find the matching record.
          *
-         * @param array $attributes
          * @param (\Closure(): array)|array $values
          * @return TModel
          * @throws \Illuminate\Database\UniqueConstraintViolationException
@@ -32071,7 +31729,6 @@ namespace  {
         /**
          * Create or update a record matching the attributes, and fill it with values.
          *
-         * @param array $attributes
          * @param (\Closure(): array)|array $values
          * @return TModel
          * @static
@@ -32085,8 +31742,6 @@ namespace  {
         /**
          * Create a record matching the attributes, or increment the existing record.
          *
-         * @param array $attributes
-         * @param array $extra
          * @return TModel
          * @static
          */
@@ -32224,7 +31879,6 @@ namespace  {
         /**
          * Register a closure to be invoked after the query is executed.
          *
-         * @param \Closure $callback
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -32335,7 +31989,6 @@ namespace  {
         /**
          * Save a new model and return the instance.
          *
-         * @param array $attributes
          * @return TModel
          * @static
          */
@@ -32348,7 +32001,6 @@ namespace  {
         /**
          * Save a new model and return the instance without raising model events.
          *
-         * @param array $attributes
          * @return TModel
          * @static
          */
@@ -32361,7 +32013,6 @@ namespace  {
         /**
          * Save a new model and return the instance. Allow mass-assignment.
          *
-         * @param array $attributes
          * @return TModel
          * @static
          */
@@ -32374,7 +32025,6 @@ namespace  {
         /**
          * Save a new model instance with mass assignment without raising model events.
          *
-         * @param array $attributes
          * @return TModel
          * @static
          */
@@ -32387,7 +32037,6 @@ namespace  {
         /**
          * Insert new records or update the existing ones.
          *
-         * @param array $values
          * @param array|string $uniqueBy
          * @param array|null $update
          * @return int
@@ -32402,7 +32051,6 @@ namespace  {
         /**
          * Register a replacement for the default delete function.
          *
-         * @param \Closure $callback
          * @return void
          * @static
          */
@@ -32481,7 +32129,6 @@ namespace  {
          *
          * The given key / value pairs will also be added as where conditions to the query.
          *
-         * @param \Illuminate\Contracts\Database\Query\Expression|array|string $attributes
          * @param mixed $value
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
@@ -32571,7 +32218,6 @@ namespace  {
         /**
          * Set the relationships being eagerly loaded.
          *
-         * @param array $eagerLoad
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -32584,7 +32230,6 @@ namespace  {
         /**
          * Indicate that the given relationships should not be eagerly loaded.
          *
-         * @param array $relations
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -32721,7 +32366,6 @@ namespace  {
         /**
          * Register a closure to be invoked on a clone.
          *
-         * @param \Closure $callback
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -35820,7 +35464,6 @@ namespace  {
          * Add a "having not between" clause to the query.
          *
          * @param string $column
-         * @param iterable $values
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -35834,7 +35477,6 @@ namespace  {
          * Add an "or having between" clause to the query.
          *
          * @param string $column
-         * @param iterable $values
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -35848,7 +35490,6 @@ namespace  {
          * Add an "or having not between" clause to the query.
          *
          * @param string $column
-         * @param iterable $values
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
@@ -36174,7 +35815,6 @@ namespace  {
         /**
          * Set a query execution timeout in seconds.
          *
-         * @param int|null $seconds
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @throws InvalidArgumentException
          * @static
@@ -36641,7 +36281,6 @@ namespace  {
         /**
          * Merge an array of bindings into our bindings.
          *
-         * @param self $query
          * @return \Illuminate\Database\Eloquent\Builder<static>
          * @static
          */
