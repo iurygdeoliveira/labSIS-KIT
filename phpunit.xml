@@ -27,6 +27,7 @@
         <env name="PULSE_ENABLED" value="false"/>
         <env name="TELESCOPE_ENABLED" value="false"/>
         <env name="NIGHTWATCH_ENABLED" value="false"/>
+        <env name="APP_KEY" value="base64:9JTR5PCyTzLzDEJGtcL2aFWDlIjYRgzzswcPQ65IhVM="/>
         <env name="APP_LOCALE" value="pt_BR"/>
         <env name="APP_FAKER_LOCALE" value="pt_BR"/>
     </php>
