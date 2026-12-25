@@ -5,7 +5,7 @@
 
 /**
  * A helper file for Laravel, to provide autocomplete information to your IDE
- * Generated for Laravel 13.48.0.
+ * Generated for Laravel 13.49.0.
  *
  * This file should not be included in your code, only analyzed by your IDE!
  *
@@ -734,7 +734,6 @@ namespace Illuminate\Support\Facades {
         /**
          * {@inheritdoc}
          *
-         * @return \Symfony\Component\HttpFoundation\Response
          * @static
          */
         public static function handle($request, $type = 1, $catch = true)
@@ -2213,6 +2212,29 @@ namespace Illuminate\Support\Facades {
             return $instance->addCommandRoutePaths($paths);
         }
 
+        /**
+         * Get the commands discovered in the command paths, or null if discovery has not run.
+         *
+         * @return array<int, string>|null
+         * @static
+         */
+        public static function discoveredCommands()
+        {
+            /** @var \Illuminate\Foundation\Console\Kernel $instance */
+            return $instance->discoveredCommands();
+        }
+
+        /**
+         * Resolve the discovered commands using the given callback instead of scanning the command paths.
+         *
+         * @param (\Closure(): array<int, string>)|null $callback
+         * @static
+         */
+        public static function alwaysUseDiscoveredCommands($callback)
+        {
+            return \Illuminate\Foundation\Console\Kernel::alwaysUseDiscoveredCommands($callback);
+        }
+
             }
     /**
      * @see \Illuminate\Auth\AuthManager
@@ -3550,9 +3572,8 @@ namespace Illuminate\Support\Facades {
         /**
          * Register the routes for handling broadcast authentication and sockets.
          *
-         * Alias of "routes" method.
-         *
          * @return void
+         * @deprecated Use the `routes()` method instead.
          * @static
          */
         public static function channelRoutes($attributes = null)
@@ -12362,6 +12383,7 @@ namespace Illuminate\Support\Facades {
          * @param \BackedEnum|string|null $queue
          * @param \Illuminate\Contracts\Mail\Mailable $view
          * @return mixed
+         * @deprecated Use the `onQueue()` method instead.
          * @static
          */
         public static function queueOn($queue, $view)
@@ -12482,19 +12504,6 @@ namespace Illuminate\Support\Facades {
         }
 
         /**
-         * Get a driver instance.
-         *
-         * @param \UnitEnum|string|null $driver
-         * @return mixed
-         * @static
-         */
-        public static function driver($driver = null)
-        {
-            /** @var \Illuminate\Notifications\ChannelManager $instance */
-            return $instance->driver($driver);
-        }
-
-        /**
          * Get the default channel driver name.
          *
          * @return string
@@ -12510,6 +12519,7 @@ namespace Illuminate\Support\Facades {
          * Get the default channel driver name.
          *
          * @return string
+         * @deprecated Use the `getDefaultDriver()` method instead.
          * @static
          */
         public static function deliversVia()
@@ -12653,6 +12663,21 @@ namespace Illuminate\Support\Facades {
         {
             /** @var \Illuminate\Notifications\ChannelManager $instance */
             return $instance->resolveQueueFromQueueRoute($queueable);
+        }
+
+        /**
+         * Get a driver instance.
+         *
+         * @param \UnitEnum|string|null $driver
+         * @return mixed
+         * @throws \InvalidArgumentException
+         * @static
+         */
+        public static function driver($driver = null)
+        {
+            //Method inherited from \Illuminate\Support\Manager 
+            /** @var \Illuminate\Notifications\ChannelManager $instance */
+            return $instance->driver($driver);
         }
 
         /**
@@ -13069,7 +13094,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Record the given process if processes should be recorded.
          *
-         * @param \Illuminate\Contracts\Process\ProcessResult $result
          * @return \Illuminate\Process\Factory
          * @static
          */
@@ -13082,7 +13106,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Record the given process.
          *
-         * @param \Illuminate\Contracts\Process\ProcessResult $result
          * @return \Illuminate\Process\Factory
          * @static
          */
@@ -14602,6 +14625,7 @@ namespace Illuminate\Support\Facades {
          * @param string $key
          * @param \DateTimeInterface|\DateInterval|int $decaySeconds
          * @return int
+         * @deprecated Use the `increment()` method instead.
          * @static
          */
         public static function hit($key, $decaySeconds = 60)
@@ -14686,6 +14710,7 @@ namespace Illuminate\Support\Facades {
          * @param string $key
          * @param int $maxAttempts
          * @return int
+         * @deprecated Use the `remaining()` method instead.
          * @static
          */
         public static function retriesLeft($key, $maxAttempts)
@@ -14977,7 +15002,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Set the active session store.
          *
-         * @param \Illuminate\Session\Store $session
          * @return void
          * @static
          */
@@ -15464,7 +15488,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create a new request instance from the given Laravel request.
          *
-         * @param \Illuminate\Http\Request $from
          * @param \Illuminate\Http\Request|null $to
          * @return static
          * @static
@@ -15477,7 +15500,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Create an Illuminate request from a Symfony instance.
          *
-         * @param \Symfony\Component\HttpFoundation\Request $request
          * @return static
          * @static
          */
@@ -15489,7 +15511,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Clones a request and overrides some of its parameters.
          *
-         * @return static
          * @param array|null $query The GET parameters
          * @param array|null $request The POST parameters
          * @param array|null $attributes The request attributes (parameters parsed from the PATH_INFO, ...)
@@ -16069,6 +16090,21 @@ namespace Illuminate\Support\Facades {
         {
             /** @var \Illuminate\Http\Request $instance */
             return $instance->all($keys);
+        }
+
+        /**
+         * Get the keys of non-empty input values that collide with uploaded files.
+         *
+         * Because only one of the colliding values is validated, the values that
+         * are returned by "input()" or "file()" may not have been validated.
+         *
+         * @return list<string>
+         * @static
+         */
+        public static function inputFileCollisions()
+        {
+            /** @var \Illuminate\Http\Request $instance */
+            return $instance->inputFileCollisions();
         }
 
         /**
@@ -18907,6 +18943,7 @@ namespace Illuminate\Support\Facades {
          * Get the currently dispatched route instance.
          *
          * @return \Illuminate\Routing\Route|null
+         * @deprecated Use the `current()` method instead.
          * @static
          */
         public static function getCurrentRoute()
@@ -20707,7 +20744,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Flash a key / value pair to the session.
          *
-         * @param \UnitEnum|string $key
          * @param mixed $value
          * @return void
          * @static
@@ -21185,6 +21221,7 @@ namespace Illuminate\Support\Facades {
          *
          * @param \UnitEnum|string|null $name
          * @return \Illuminate\Filesystem\LocalFilesystemAdapter
+         * @deprecated Use the `disk()` method instead.
          * @static
          */
         public static function drive($name = null)
@@ -23728,7 +23765,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Call the composer for a given view.
          *
-         * @param \Illuminate\Contracts\View\View $view
          * @return void
          * @static
          */
@@ -23741,7 +23777,6 @@ namespace Illuminate\Support\Facades {
         /**
          * Call the creator for a given view.
          *
-         * @param \Illuminate\Contracts\View\View $view
          * @return void
          * @static
          */
@@ -27724,6 +27759,15 @@ namespace Illuminate\Database\Eloquent\Relations {
      */
     class Relation {
         /**
+         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::withoutPowerJoinParentConstraints()
+         * @static
+         */
+        public static function withoutPowerJoinParentConstraints()
+        {
+            return \Illuminate\Database\Eloquent\Relations\Relation::withoutPowerJoinParentConstraints();
+        }
+
+        /**
          * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::performJoinForEloquentPowerJoins()
          * @param mixed $builder
          * @param mixed $joinType
@@ -27731,12 +27775,24 @@ namespace Illuminate\Database\Eloquent\Relations {
          * @param mixed $alias
          * @param bool $disableExtraConditions
          * @param string|null $morphable
-         * @param bool $hasCheck
+         * @param bool $onlyPivot
          * @static
          */
-        public static function performJoinForEloquentPowerJoins($builder, $joinType = 'leftJoin', $callback = null, $alias = null, $disableExtraConditions = false, $morphable = null, $hasCheck = false)
+        public static function performJoinForEloquentPowerJoins($builder, $joinType = 'leftJoin', $callback = null, $alias = null, $disableExtraConditions = false, $morphable = null, $onlyPivot = false)
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::performJoinForEloquentPowerJoins($builder, $joinType, $callback, $alias, $disableExtraConditions, $morphable, $hasCheck);
+            return \Illuminate\Database\Eloquent\Relations\Relation::performJoinForEloquentPowerJoins($builder, $joinType, $callback, $alias, $disableExtraConditions, $morphable, $onlyPivot);
+        }
+
+        /**
+         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::getParentTableOrAlias()
+         * @param \Illuminate\Database\Eloquent\Builder $builder
+         * @param \Illuminate\Database\Eloquent\Model $parent
+         * @return string
+         * @static
+         */
+        public static function getParentTableOrAlias($builder, $parent)
+        {
+            return \Illuminate\Database\Eloquent\Relations\Relation::getParentTableOrAlias($builder, $parent);
         }
 
         /**
@@ -27760,11 +27816,12 @@ namespace Illuminate\Database\Eloquent\Relations {
          * @param mixed $callback
          * @param mixed $alias
          * @param bool $disableExtraConditions
+         * @param bool $onlyPivot
          * @static
          */
-        public static function performJoinForEloquentPowerJoinsForBelongsToMany($builder, $joinType, $callback = null, $alias = null, $disableExtraConditions = false)
+        public static function performJoinForEloquentPowerJoinsForBelongsToMany($builder, $joinType, $callback = null, $alias = null, $disableExtraConditions = false, $onlyPivot = false)
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::performJoinForEloquentPowerJoinsForBelongsToMany($builder, $joinType, $callback, $alias, $disableExtraConditions);
+            return \Illuminate\Database\Eloquent\Relations\Relation::performJoinForEloquentPowerJoinsForBelongsToMany($builder, $joinType, $callback, $alias, $disableExtraConditions, $onlyPivot);
         }
 
         /**
@@ -27774,11 +27831,12 @@ namespace Illuminate\Database\Eloquent\Relations {
          * @param mixed $callback
          * @param mixed $alias
          * @param bool $disableExtraConditions
+         * @param bool $onlyPivot
          * @static
          */
-        public static function performJoinForEloquentPowerJoinsForMorphToMany($builder, $joinType, $callback = null, $alias = null, $disableExtraConditions = false)
+        public static function performJoinForEloquentPowerJoinsForMorphToMany($builder, $joinType, $callback = null, $alias = null, $disableExtraConditions = false, $onlyPivot = false)
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::performJoinForEloquentPowerJoinsForMorphToMany($builder, $joinType, $callback, $alias, $disableExtraConditions);
+            return \Illuminate\Database\Eloquent\Relations\Relation::performJoinForEloquentPowerJoinsForMorphToMany($builder, $joinType, $callback, $alias, $disableExtraConditions, $onlyPivot);
         }
 
         /**
@@ -27817,12 +27875,33 @@ namespace Illuminate\Database\Eloquent\Relations {
          * @param mixed $callback
          * @param mixed $alias
          * @param bool $disableExtraConditions
-         * @param bool $hasCheck
          * @static
          */
-        public static function performJoinForEloquentPowerJoinsForHasMany($builder, $joinType, $callback = null, $alias = null, $disableExtraConditions = false, $hasCheck = false)
+        public static function performJoinForEloquentPowerJoinsForHasMany($builder, $joinType, $callback = null, $alias = null, $disableExtraConditions = false)
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::performJoinForEloquentPowerJoinsForHasMany($builder, $joinType, $callback, $alias, $disableExtraConditions, $hasCheck);
+            return \Illuminate\Database\Eloquent\Relations\Relation::performJoinForEloquentPowerJoinsForHasMany($builder, $joinType, $callback, $alias, $disableExtraConditions);
+        }
+
+        /**
+         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::applyOneOfManyCondition()
+         * @param \Kirschbaum\PowerJoins\PowerJoinClause $join
+         * @param mixed $callback
+         * @param bool $disableExtraConditions
+         * @static
+         */
+        public static function applyOneOfManyCondition($join, $callback, $disableExtraConditions)
+        {
+            return \Illuminate\Database\Eloquent\Relations\Relation::applyOneOfManyCondition($join, $callback, $disableExtraConditions);
+        }
+
+        /**
+         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::includeTrashedInAggregates()
+         * @param \Illuminate\Database\Eloquent\Builder $query
+         * @static
+         */
+        public static function includeTrashedInAggregates($query)
+        {
+            return \Illuminate\Database\Eloquent\Relations\Relation::includeTrashedInAggregates($query);
         }
 
         /**
@@ -27845,11 +27924,13 @@ namespace Illuminate\Database\Eloquent\Relations {
          * @param mixed $operator
          * @param mixed $count
          * @param string|null $morphable
+         * @param string $boolean
+         * @param bool $isNested
          * @static
          */
-        public static function performHavingForEloquentPowerJoins($builder, $operator, $count, $morphable = null)
+        public static function performHavingForEloquentPowerJoins($builder, $operator, $count, $morphable = null, $boolean = 'and', $isNested = false)
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::performHavingForEloquentPowerJoins($builder, $operator, $count, $morphable);
+            return \Illuminate\Database\Eloquent\Relations\Relation::performHavingForEloquentPowerJoins($builder, $operator, $count, $morphable, $boolean, $isNested);
         }
 
         /**
@@ -27883,74 +27964,45 @@ namespace Illuminate\Database\Eloquent\Relations {
         /**
          * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::applyExtraConditions()
          * @param \Kirschbaum\PowerJoins\PowerJoinClause $join
+         * @param \Kirschbaum\PowerJoins\PowerJoinClause|null $intermediateJoin
          * @static
          */
-        public static function applyExtraConditions($join)
+        public static function applyExtraConditions($join, $intermediateJoin = null)
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::applyExtraConditions($join);
+            return \Illuminate\Database\Eloquent\Relations\Relation::applyExtraConditions($join, $intermediateJoin);
         }
 
         /**
-         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::applyBasicCondition()
-         * @param mixed $join
-         * @param mixed $condition
+         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::ensureNoConditionsOnRelatedTable()
+         * @return void
          * @static
          */
-        public static function applyBasicCondition($join, $condition)
+        public static function ensureNoConditionsOnRelatedTable()
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::applyBasicCondition($join, $condition);
+            \Illuminate\Database\Eloquent\Relations\Relation::ensureNoConditionsOnRelatedTable();
         }
 
         /**
-         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::applyNullCondition()
-         * @param mixed $join
-         * @param mixed $condition
+         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::hasRawConditions()
+         * @param array $wheres
+         * @return bool
          * @static
          */
-        public static function applyNullCondition($join, $condition)
+        public static function hasRawConditions($wheres)
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::applyNullCondition($join, $condition);
+            return \Illuminate\Database\Eloquent\Relations\Relation::hasRawConditions($wheres);
         }
 
         /**
-         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::applyNotNullCondition()
-         * @param mixed $join
-         * @param mixed $condition
+         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::hasConditionsOnlyOnTable()
+         * @param string $table
+         * @param array|null $wheres
+         * @return bool
          * @static
          */
-        public static function applyNotNullCondition($join, $condition)
+        public static function hasConditionsOnlyOnTable($table, $wheres = null)
         {
-            return \Illuminate\Database\Eloquent\Relations\Relation::applyNotNullCondition($join, $condition);
-        }
-
-        /**
-         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::applyNestedCondition()
-         * @param mixed $join
-         * @param mixed $condition
-         * @static
-         */
-        public static function applyNestedCondition($join, $condition)
-        {
-            return \Illuminate\Database\Eloquent\Relations\Relation::applyNestedCondition($join, $condition);
-        }
-
-        /**
-         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::shouldNotApplyExtraCondition()
-         * @param mixed $condition
-         * @static
-         */
-        public static function shouldNotApplyExtraCondition($condition)
-        {
-            return \Illuminate\Database\Eloquent\Relations\Relation::shouldNotApplyExtraCondition($condition);
-        }
-
-        /**
-         * @see \Kirschbaum\PowerJoins\Mixins\RelationshipsExtraMethods::getPowerJoinExistenceCompareKey()
-         * @static
-         */
-        public static function getPowerJoinExistenceCompareKey()
-        {
-            return \Illuminate\Database\Eloquent\Relations\Relation::getPowerJoinExistenceCompareKey();
+            return \Illuminate\Database\Eloquent\Relations\Relation::hasConditionsOnlyOnTable($table, $wheres);
         }
 
             }
@@ -33547,19 +33599,20 @@ namespace  {
          * @param int $count
          * @param string $boolean
          * @param \Closure|array|string|null $callback
+         * @param string|null $morphable
          * @return static
          * @static
          */
-        public static function hasNestedUsingJoins($relations, $operator = '>=', $count = 1, $boolean = 'and', $callback = null)
+        public static function hasNestedUsingJoins($relations, $operator = '>=', $count = 1, $boolean = 'and', $callback = null, $morphable = null)
         {
-            return \Illuminate\Database\Eloquent\Builder::hasNestedUsingJoins($relations, $operator, $count, $boolean, $callback);
+            return \Illuminate\Database\Eloquent\Builder::hasNestedUsingJoins($relations, $operator, $count, $boolean, $callback, $morphable);
         }
 
         /**
          * @see \Kirschbaum\PowerJoins\Mixins\JoinRelationship::powerJoinDoesntHave()
          * @param mixed $relation
          * @param mixed $boolean
-         * @param \Closure|null $callback
+         * @param \Closure|array|null $callback
          * @static
          */
         public static function powerJoinDoesntHave($relation, $boolean = 'and', $callback = null)
@@ -33609,12 +33662,14 @@ namespace  {
 
         /**
          * @see \Kirschbaum\PowerJoins\Mixins\QueryRelationshipExistence::getRelationWithoutConstraintsProxy()
-         * @param mixed $relation
+         * @param string $name
+         * @param \Illuminate\Database\Eloquent\Model|null $model
+         * @return \Illuminate\Database\Eloquent\Relations\Relation
          * @static
          */
-        public static function getRelationWithoutConstraintsProxy($relation)
+        public static function getRelationWithoutConstraintsProxy($name, $model = null)
         {
-            return \Illuminate\Database\Eloquent\Builder::getRelationWithoutConstraintsProxy($relation);
+            return \Illuminate\Database\Eloquent\Builder::getRelationWithoutConstraintsProxy($name, $model);
         }
 
         /**
@@ -35964,10 +36019,11 @@ namespace  {
         }
 
         /**
-         * Alias for the "avg" method.
+         * Retrieve the average of the values of a given column.
          *
          * @param \Illuminate\Contracts\Database\Query\Expression|string $column
          * @return mixed
+         * @deprecated Use the `avg()` method instead.
          * @static
          */
         public static function average($column)
@@ -36026,6 +36082,19 @@ namespace  {
         {
             /** @var \Illuminate\Database\Query\Builder $instance */
             return $instance->insertOrIgnore($values);
+        }
+
+        /**
+         * Insert new records into the database and return the specified columns.
+         *
+         * @param non-empty-array<non-empty-string> $returning
+         * @return \Illuminate\Support\Collection
+         * @static
+         */
+        public static function insertReturning($values, $returning = [])
+        {
+            /** @var \Illuminate\Database\Query\Builder $instance */
+            return $instance->insertReturning($values, $returning);
         }
 
         /**
