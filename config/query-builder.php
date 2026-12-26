@@ -23,16 +23,28 @@ return [
     ],
 
     /*
-     * Related model counts are included using the relationship name suffixed with this string.
-     * For example: GET /users?include=postsCount
+     * The delimiter used to split array values in query parameters.
+     * For example: ?filter[name]=John,Jane uses ',' as delimiter.
      */
-    'count_suffix' => 'Count',
+    'delimiter' => ',',
 
     /*
-     * Related model exists are included using the relationship name suffixed with this string.
-     * For example: GET /users?include=postsExists
+     * Whether filter values should be split by the configured delimiter.
      */
-    'exists_suffix' => 'Exists',
+    'filter_value_splitting_enabled' => true,
+
+    /*
+     * Related model aggregates are included using the relationship name suffixed with these strings.
+     * For example: GET /users?include=postsCount or GET /users?include=postsViewsSum
+     */
+    'suffixes' => [
+        'count' => 'Count',
+        'exists' => 'Exists',
+        'min' => 'Min',
+        'max' => 'Max',
+        'sum' => 'Sum',
+        'avg' => 'Avg',
+    ],
 
     /*
      * By default the package will throw an `InvalidFilterQuery` exception when a filter in the
@@ -50,7 +62,7 @@ return [
      * By default the package will throw an `InvalidIncludeQuery` exception when an include in the
      * URL is not allowed in the `allowedIncludes()` method.
      */
-    'disable_invalid_includes_query_exception' => false,
+    'disable_invalid_include_query_exception' => false,
 
     /*
      * By default, the package expects relationship names to be snake case plural when using fields[relationship].
@@ -73,7 +85,7 @@ return [
      * `camelCase` => Matches table names like 'top_orders' to 'fields[topOrders]'
      * `none` => Uses the exact table name
      */
-    'convert_relation_table_name_strategy' => false,
+    'convert_relation_table_name_strategy' => null,
 
     /*
      * By default, the package expects the field names to match the database names

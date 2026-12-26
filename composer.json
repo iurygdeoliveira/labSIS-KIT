@@ -27,8 +27,8 @@
         "nesbot/carbon": "^3.10",
         "resend/resend-laravel": "^1.4",
         "spatie/laravel-backup": "^10.2",
-        "spatie/laravel-permission": "^6.21",
-        "spatie/laravel-query-builder": "^6.4"
+        "spatie/laravel-permission": "^8.0",
+        "spatie/laravel-query-builder": "^7.0"
     },
     "require-dev": {
         "barryvdh/laravel-ide-helper": "^3.6",
