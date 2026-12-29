@@ -63,12 +63,13 @@ class LogAuthenticationActivity
     {
         $user = $event->user;
 
+        if (! $user) {
+            return;
+        }
+
         AuthenticationLog::create([
-            'authenticatable_type' => $user ? $user::class : 'Unknown', // 'Unknown' or record valid attempts for non-existing users? Standard practice: only if user exists or store attempted email.
-            // If user is null (invalid email), we can't store authenticatable_id easily unless we store strict 'email'.
-            // For now, let's only log if we have a user (wrong password) or skip.
-            // Better: If user is known, log it.
-            'authenticatable_id' => $user?->getAuthIdentifier(),
+            'authenticatable_type' => $user::class,
+            'authenticatable_id' => $user->getAuthIdentifier(),
             'ip_address' => $this->request->ip(),
             'user_agent' => $this->request->userAgent(),
             'login_at' => Date::now(),

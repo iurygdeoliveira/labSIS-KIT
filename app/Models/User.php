@@ -261,7 +261,7 @@ class User extends Authenticatable implements FilamentUser, HasAppAuthentication
             return true;
         }
 
-        if ($this->isSuspended()) {
+        if ($this->isSuspended() || ! $this->isApproved()) {
             return false;
         }
 

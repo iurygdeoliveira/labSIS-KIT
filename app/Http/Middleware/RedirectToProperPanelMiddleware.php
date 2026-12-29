@@ -4,8 +4,6 @@ declare(strict_types=1);
 
 namespace App\Http\Middleware;
 
-use App\Enums\OrganizationRole;
-use App\Filament\Pages\Auth\VerificationPending;
 use App\Models\User;
 use Closure;
 use Filament\Facades\Filament;
@@ -36,8 +34,8 @@ class RedirectToProperPanelMiddleware
 
         $panel = Filament::getCurrentPanel();
 
-        // 1. Verificar aprovação do usuário
-        if (($response = $this->handlePendingVerification($user, $request, $next)) instanceof Response) {
+        // 1. Verificar se a conta está suspensa ou pendente de aprovação
+        if (($response = $this->handleBlockedAccount($user, $request, $next)) instanceof Response) {
             return $response;
         }
 
@@ -72,24 +70,19 @@ class RedirectToProperPanelMiddleware
         return redirect()->to('/login');
     }
 
-    private function handlePendingVerification(User $user, Request $request, Closure $next): ?Response
+    private function handleBlockedAccount(User $user, Request $request, Closure $next): ?Response
     {
-        // Administradores ignoram verificação
-        if ($user->hasRole(OrganizationRole::Admin->value)) {
+        $statusRoute = match (true) {
+            ! $user->isApproved() => 'filament.auth.verification-pending',
+            $user->isSuspended() => 'filament.auth.account-suspended',
+            default => null,
+        };
+
+        if ($statusRoute === null) {
             return null;
         }
 
-        if (! $user->isApproved() && ! $request->routeIs('*.verification-pending')) {
-            // Permitir acesso a rotas de autenticação (login, registro, etc.)
-            if ($request->routeIs('filament.auth.*')) {
-                return $next($request);
-            }
-
-            // Redirecionar para página de verificação pendente
-            return redirect()->to(VerificationPending::getUrl());
-        }
-
-        return null;
+        return $request->routeIs($statusRoute) ? $next($request) : redirect()->route($statusRoute);
     }
 
     private function handleAuthPanelRedirect(User $user, ?Panel $panel): ?Response
