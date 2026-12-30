@@ -5,7 +5,7 @@
 
 /**
  * A helper file for Laravel, to provide autocomplete information to your IDE
- * Generated for Laravel 13.49.0.
+ * Generated for Laravel 13.50.0.
  *
  * This file should not be included in your code, only analyzed by your IDE!
  *
@@ -896,6 +896,18 @@ namespace Illuminate\Support\Facades {
         {
             /** @var \Illuminate\Foundation\Application $instance */
             return $instance->getCachedEventsPath();
+        }
+
+        /**
+         * Get the path to the preload file.
+         *
+         * @return string
+         * @static
+         */
+        public static function getCachedPreloadPath()
+        {
+            /** @var \Illuminate\Foundation\Application $instance */
+            return $instance->getCachedPreloadPath();
         }
 
         /**
@@ -2233,6 +2245,29 @@ namespace Illuminate\Support\Facades {
         public static function alwaysUseDiscoveredCommands($callback)
         {
             return \Illuminate\Foundation\Console\Kernel::alwaysUseDiscoveredCommands($callback);
+        }
+
+        /**
+         * Get the Laravel application instance.
+         *
+         * @static
+         */
+        public static function getApplication()
+        {
+            /** @var \Illuminate\Foundation\Console\Kernel $instance */
+            return $instance->getApplication();
+        }
+
+        /**
+         * Set the Laravel application instance.
+         *
+         * @return \Illuminate\Foundation\Console\Kernel
+         * @static
+         */
+        public static function setApplication($app)
+        {
+            /** @var \Illuminate\Foundation\Console\Kernel $instance */
+            return $instance->setApplication($app);
         }
 
             }
@@ -5580,7 +5615,7 @@ namespace Illuminate\Support\Facades {
          * Get a driver instance by name.
          *
          * @param \UnitEnum|string|null $name
-         * @return mixed
+         * @return \Illuminate\Contracts\Concurrency\Driver
          * @static
          */
         public static function driver($name = null)
@@ -9031,6 +9066,29 @@ namespace Illuminate\Support\Facades {
         {
             /** @var \Illuminate\Events\Dispatcher $instance */
             return $instance->getRawListeners();
+        }
+
+        /**
+         * Get the container instance used by the dispatcher.
+         *
+         * @static
+         */
+        public static function getContainer()
+        {
+            /** @var \Illuminate\Events\Dispatcher $instance */
+            return $instance->getContainer();
+        }
+
+        /**
+         * Set the container instance used by the dispatcher.
+         *
+         * @return \Illuminate\Events\Dispatcher
+         * @static
+         */
+        public static function setContainer($container)
+        {
+            /** @var \Illuminate\Events\Dispatcher $instance */
+            return $instance->setContainer($container);
         }
 
         /**
@@ -24619,6 +24677,77 @@ namespace Illuminate\Support\Facades {
         }
 
         /**
+         * Fetch the assets to prefetch for the given entrypoints from a route instead of writing them to the HTML.
+         *
+         * @param string|string[]|(\Closure(\Illuminate\Http\Request, string[]): (string|string[])) $entrypoints
+         * @param string $uri
+         * @param string $name
+         * @return \Illuminate\Foundation\Vite
+         * @throws \InvalidArgumentException
+         * @static
+         */
+        public static function usePrefetchRoute($entrypoints, $uri = '_vite/prefetch', $name = 'vite.prefetch')
+        {
+            /** @var \Illuminate\Foundation\Vite $instance */
+            return $instance->usePrefetchRoute($entrypoints, $uri, $name);
+        }
+
+        /**
+         * Get the URI that serves the assets to prefetch.
+         *
+         * @return string|null
+         * @internal
+         * @static
+         */
+        public static function prefetchRoute()
+        {
+            /** @var \Illuminate\Foundation\Vite $instance */
+            return $instance->prefetchRoute();
+        }
+
+        /**
+         * Get the name of the route that serves the assets to prefetch.
+         *
+         * @return string
+         * @internal
+         * @static
+         */
+        public static function prefetchRouteName()
+        {
+            /** @var \Illuminate\Foundation\Vite $instance */
+            return $instance->prefetchRouteName();
+        }
+
+        /**
+         * Get the attributes of the assets to prefetch for the given entrypoints.
+         *
+         * @param string[] $entrypoints
+         * @param string|null $buildDirectory
+         * @return array<int, array<string, string>>
+         * @internal
+         * @static
+         */
+        public static function prefetchAssets($entrypoints, $buildDirectory = null)
+        {
+            /** @var \Illuminate\Foundation\Vite $instance */
+            return $instance->prefetchAssets($entrypoints, $buildDirectory);
+        }
+
+        /**
+         * Respond with the assets to prefetch for a signed prefetch route request.
+         *
+         * @param \Illuminate\Http\Request $request
+         * @return \Illuminate\Http\JsonResponse
+         * @internal
+         * @static
+         */
+        public static function handlePrefetchRequest($request)
+        {
+            /** @var \Illuminate\Foundation\Vite $instance */
+            return $instance->handlePrefetchRequest($request);
+        }
+
+        /**
          * Generate React refresh runtime script.
          *
          * @return \Illuminate\Support\HtmlString|void
@@ -28110,7 +28239,7 @@ namespace Illuminate\Database\Eloquent\Relations {
     /**
      * @template TRelatedModel of \Illuminate\Database\Eloquent\Model
      * @template TDeclaringModel of \Illuminate\Database\Eloquent\Model
-     * @template TResult
+     * @template-covariant TResult
      * @mixin \Illuminate\Database\Eloquent\Builder<TRelatedModel>
      */
     class Relation {
@@ -37135,6 +37264,19 @@ namespace  {
         {
             /** @var \Illuminate\Database\Query\Builder $instance */
             return $instance->insertOrIgnoreUsing($columns, $query);
+        }
+
+        /**
+         * Update records in the database and return the specified columns of the updated records.
+         *
+         * @param non-empty-array<non-empty-string> $returning
+         * @return \Illuminate\Support\Collection
+         * @static
+         */
+        public static function updateReturning($values, $returning = ['*'])
+        {
+            /** @var \Illuminate\Database\Query\Builder $instance */
+            return $instance->updateReturning($values, $returning);
         }
 
         /**
