@@ -13327,16 +13327,16 @@
         },
         {
             "name": "laravel/boost",
-            "version": "v2.11.2",
+            "version": "v2.11.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/boost.git",
-                "reference": "df11f33496bb31fb6b452eb78550941c9208a3fc"
+                "reference": "9df1f74875dd2242b153f1d9a7ed01fa454c51c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/boost/zipball/df11f33496bb31fb6b452eb78550941c9208a3fc",
-                "reference": "df11f33496bb31fb6b452eb78550941c9208a3fc",
+                "url": "https://api.github.com/repos/laravel/boost/zipball/9df1f74875dd2242b153f1d9a7ed01fa454c51c9",
+                "reference": "9df1f74875dd2242b153f1d9a7ed01fa454c51c9",
                 "shasum": ""
             },
             "require": {
@@ -13391,8 +13391,8 @@
                 "issues": "https://github.com/laravel/boost/issues",
                 "source": "https://github.com/laravel/boost"
             },
-            "time": "2026-12-18T07:46:33+00:00",
-            "published-time": "2026-12-18T07:47:41+00:00"
+            "time": "2027-01-01T16:38:52+00:00",
+            "published-time": "2027-01-01T16:39:38+00:00"
         },
         {
             "name": "laravel/doctor",
